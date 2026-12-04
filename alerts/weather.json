@@ -1,53 +1,13 @@
 {
  "source": "Met Office weather warnings (Crown copyright)",
  "regions": {
-  "uk": [
-   {
-    "title": "Yellow warning of fog affecting Dumfries, Galloway, Lothian & Borders",
-    "description": "Yellow warning of fog affecting Dumfries, Galloway, Lothian & Borders: East Lothian, Edinburgh, Midlothian Council, West Lothian valid from 1630 Thu 03 Dec to 0600 Fri 04 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-03&id=8938e07c-b08e-44ce-90d9-4de356230e41&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of fog affecting Central, Tayside & Fife",
-    "description": "Yellow warning of fog affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 1630 Thu 03 Dec to 0600 Fri 04 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-03&id=8938e07c-b08e-44ce-90d9-4de356230e41&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of fog affecting Strathclyde",
-    "description": "Yellow warning of fog affecting Strathclyde: Argyll and Bute, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Lanarkshire, Renfrewshire, South Lanarkshire, West Dunbartonshire valid from 1630 Thu 03 Dec to 0600 Fri 04 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-03&id=8938e07c-b08e-44ce-90d9-4de356230e41&referrer=rss",
-    "published": ""
-   }
-  ],
+  "uk": [],
   "os": [],
   "he": [],
   "gr": [],
-  "st": [
-   {
-    "title": "Yellow warning of fog affecting Strathclyde",
-    "description": "Yellow warning of fog affecting Strathclyde: Argyll and Bute, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Lanarkshire, Renfrewshire, South Lanarkshire, West Dunbartonshire valid from 1630 Thu 03 Dec to 0600 Fri 04 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-03&id=8938e07c-b08e-44ce-90d9-4de356230e41&referrer=rss",
-    "published": ""
-   }
-  ],
-  "ta": [
-   {
-    "title": "Yellow warning of fog affecting Central, Tayside & Fife",
-    "description": "Yellow warning of fog affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 1630 Thu 03 Dec to 0600 Fri 04 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-03&id=8938e07c-b08e-44ce-90d9-4de356230e41&referrer=rss",
-    "published": ""
-   }
-  ],
-  "dg": [
-   {
-    "title": "Yellow warning of fog affecting Dumfries, Galloway, Lothian & Borders",
-    "description": "Yellow warning of fog affecting Dumfries, Galloway, Lothian & Borders: East Lothian, Edinburgh, Midlothian Council, West Lothian valid from 1630 Thu 03 Dec to 0600 Fri 04 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-03&id=8938e07c-b08e-44ce-90d9-4de356230e41&referrer=rss",
-    "published": ""
-   }
-  ],
+  "st": [],
+  "ta": [],
+  "dg": [],
   "ni": [],
   "wl": [],
   "nw": [],
