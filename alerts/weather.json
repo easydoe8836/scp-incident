@@ -1,52 +1,12 @@
 {
  "source": "Met Office weather warnings (Crown copyright)",
  "regions": {
-  "uk": [
-   {
-    "title": "Yellow warning of ice affecting Grampian",
-    "description": "Yellow warning of ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0751 Sat 12 Dec to 1000 Sat 12 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting Highlands & Eilean Siar",
-    "description": "Yellow warning of ice affecting Highlands & Eilean Siar: Highland valid from 0751 Sat 12 Dec to 1000 Sat 12 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting Central, Tayside & Fife",
-    "description": "Yellow warning of ice affecting Central, Tayside & Fife: Angus, Perth and Kinross valid from 0751 Sat 12 Dec to 1000 Sat 12 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
-    "published": ""
-   }
-  ],
+  "uk": [],
   "os": [],
-  "he": [
-   {
-    "title": "Yellow warning of ice affecting Highlands & Eilean Siar",
-    "description": "Yellow warning of ice affecting Highlands & Eilean Siar: Highland valid from 0751 Sat 12 Dec to 1000 Sat 12 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
-    "published": ""
-   }
-  ],
-  "gr": [
-   {
-    "title": "Yellow warning of ice affecting Grampian",
-    "description": "Yellow warning of ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0751 Sat 12 Dec to 1000 Sat 12 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
-    "published": ""
-   }
-  ],
+  "he": [],
+  "gr": [],
   "st": [],
-  "ta": [
-   {
-    "title": "Yellow warning of ice affecting Central, Tayside & Fife",
-    "description": "Yellow warning of ice affecting Central, Tayside & Fife: Angus, Perth and Kinross valid from 0751 Sat 12 Dec to 1000 Sat 12 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
-    "published": ""
-   }
-  ],
+  "ta": [],
   "dg": [],
   "ni": [],
   "wl": [],
