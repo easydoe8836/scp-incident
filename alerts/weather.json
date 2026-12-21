@@ -1,123 +1,18 @@
 {
  "source": "Met Office weather warnings (Crown copyright)",
  "regions": {
-  "uk": [
-   {
-    "title": "Yellow warning of ice affecting Dumfries, Galloway, Lothian & Borders",
-    "description": "Yellow warning of ice affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, East Lothian, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting Grampian",
-    "description": "Yellow warning of ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting Highlands & Eilean Siar",
-    "description": "Yellow warning of ice affecting Highlands & Eilean Siar: Highland valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting North East England",
-    "description": "Yellow warning of ice affecting North East England: Durham, Northumberland valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting North West England",
-    "description": "Yellow warning of ice affecting North West England: Cumbria valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting Central, Tayside & Fife",
-    "description": "Yellow warning of ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting Yorkshire & Humber",
-    "description": "Yellow warning of ice affecting Yorkshire & Humber: North Yorkshire valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of ice affecting Strathclyde",
-    "description": "Yellow warning of ice affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
+  "uk": [],
   "os": [],
-  "he": [
-   {
-    "title": "Yellow warning of ice affecting Highlands & Eilean Siar",
-    "description": "Yellow warning of ice affecting Highlands & Eilean Siar: Highland valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
-  "gr": [
-   {
-    "title": "Yellow warning of ice affecting Grampian",
-    "description": "Yellow warning of ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
-  "st": [
-   {
-    "title": "Yellow warning of ice affecting Strathclyde",
-    "description": "Yellow warning of ice affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
-  "ta": [
-   {
-    "title": "Yellow warning of ice affecting Central, Tayside & Fife",
-    "description": "Yellow warning of ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
-  "dg": [
-   {
-    "title": "Yellow warning of ice affecting Dumfries, Galloway, Lothian & Borders",
-    "description": "Yellow warning of ice affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, East Lothian, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
+  "he": [],
+  "gr": [],
+  "st": [],
+  "ta": [],
+  "dg": [],
   "ni": [],
   "wl": [],
-  "nw": [
-   {
-    "title": "Yellow warning of ice affecting North West England",
-    "description": "Yellow warning of ice affecting North West England: Cumbria valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
-  "ne": [
-   {
-    "title": "Yellow warning of ice affecting North East England",
-    "description": "Yellow warning of ice affecting North East England: Durham, Northumberland valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
-  "yh": [
-   {
-    "title": "Yellow warning of ice affecting Yorkshire & Humber",
-    "description": "Yellow warning of ice affecting Yorkshire & Humber: North Yorkshire valid from 0500 Mon 21 Dec to 1200 Mon 21 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-    "published": ""
-   }
-  ],
+  "nw": [],
+  "ne": [],
+  "yh": [],
   "wm": [],
   "em": [],
   "ee": [],
