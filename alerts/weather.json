@@ -1,13 +1,53 @@
 {
  "source": "Met Office weather warnings (Crown copyright)",
  "regions": {
-  "uk": [],
+  "uk": [
+   {
+    "title": "Yellow warning of rain affecting Dumfries, Galloway, Lothian & Borders",
+    "description": "Yellow warning of rain affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0300 Sat 26 Dec to 1400 Sat 26 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of rain affecting Central, Tayside & Fife",
+    "description": "Yellow warning of rain affecting Central, Tayside & Fife: Falkirk, Stirling valid from 0300 Sat 26 Dec to 1400 Sat 26 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of rain affecting Strathclyde",
+    "description": "Yellow warning of rain affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0300 Sat 26 Dec to 1400 Sat 26 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
+    "published": ""
+   }
+  ],
   "os": [],
   "he": [],
   "gr": [],
-  "st": [],
-  "ta": [],
-  "dg": [],
+  "st": [
+   {
+    "title": "Yellow warning of rain affecting Strathclyde",
+    "description": "Yellow warning of rain affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0300 Sat 26 Dec to 1400 Sat 26 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
+    "published": ""
+   }
+  ],
+  "ta": [
+   {
+    "title": "Yellow warning of rain affecting Central, Tayside & Fife",
+    "description": "Yellow warning of rain affecting Central, Tayside & Fife: Falkirk, Stirling valid from 0300 Sat 26 Dec to 1400 Sat 26 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
+    "published": ""
+   }
+  ],
+  "dg": [
+   {
+    "title": "Yellow warning of rain affecting Dumfries, Galloway, Lothian & Borders",
+    "description": "Yellow warning of rain affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0300 Sat 26 Dec to 1400 Sat 26 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
+    "published": ""
+   }
+  ],
   "ni": [],
   "wl": [],
   "nw": [],
