@@ -3,9 +3,45 @@
  "regions": {
   "uk": [
    {
+    "title": "Yellow warning of snow affecting South West England",
+    "description": "Yellow warning of snow affecting South West England: Bath and North East Somerset, Bristol, Devon, Gloucestershire, North Somerset, Somerset, South Gloucestershire, Swindon, Wiltshire valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of wind affecting South West England",
+    "description": "Yellow warning of wind affecting South West England: Cornwall, Devon, Isles of Scilly, Plymouth valid from 0300 Fri 01 Jan to 1200 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=32076008-fe2f-4cf5-8474-fc1f445a140d&referrer=rss",
+    "published": ""
+   },
+   {
     "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
     "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: West Lothian valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
+    "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, East Lothian, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow affecting East of England",
+    "description": "Yellow warning of snow affecting East of England: Bedford, Cambridgeshire, Central Bedfordshire, Essex, Hertfordshire, Luton valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow affecting East Midlands",
+    "description": "Yellow warning of snow affecting East Midlands: Northamptonshire valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting East Midlands",
+    "description": "Yellow warning of snow, ice affecting East Midlands: Derbyshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
    },
    {
@@ -15,9 +51,45 @@
     "published": ""
    },
    {
+    "title": "Yellow warning of snow, ice affecting Grampian",
+    "description": "Yellow warning of snow, ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
     "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
     "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar: Highland valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
+    "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar: Na h-Eileanan Siar, Highland valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting North East England",
+    "description": "Yellow warning of snow, ice affecting North East England: Darlington, Durham, Gateshead, Newcastle upon Tyne, North Tyneside, Northumberland, South Tyneside, Sunderland valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting North West England",
+    "description": "Yellow warning of snow, ice affecting North West England: Blackburn with Darwen, Cumbria, Greater Manchester, Lancashire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Orkney & Shetland",
+    "description": "Yellow warning of snow, ice affecting Orkney & Shetland: Orkney Islands, Shetland Islands valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow affecting London & South East England",
+    "description": "Yellow warning of snow affecting London & South East England: Bracknell Forest, Buckinghamshire, Greater London, Hampshire, Milton Keynes, Oxfordshire, Reading, Surrey, West Berkshire, Windsor and Maidenhead, Wokingham valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
     "published": ""
    },
    {
@@ -27,18 +99,61 @@
     "published": ""
    },
    {
+    "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
+    "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow affecting Wales",
+    "description": "Yellow warning of snow affecting Wales: Blaenau Gwent, Bridgend, Caerphilly, Cardiff, Carmarthenshire, Ceredigion, Merthyr Tydfil, Monmouthshire, Neath Port Talbot, Newport, Powys, Rhondda Cynon Taf, Torfaen valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow affecting West Midlands",
+    "description": "Yellow warning of snow affecting West Midlands: Herefordshire, Shropshire, Warwickshire, Worcestershire valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Yorkshire & Humber",
+    "description": "Yellow warning of snow, ice affecting Yorkshire & Humber: North Yorkshire, South Yorkshire, West Yorkshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   },
+   {
     "title": "Yellow warning of snow, ice affecting Strathclyde",
     "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Dunbartonshire, Glasgow, Inverclyde, North Lanarkshire, Renfrewshire, South Lanarkshire, West Dunbartonshire valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
     "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Strathclyde",
+    "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
    }
   ],
-  "os": [],
+  "os": [
+   {
+    "title": "Yellow warning of snow, ice affecting Orkney & Shetland",
+    "description": "Yellow warning of snow, ice affecting Orkney & Shetland: Orkney Islands, Shetland Islands valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   }
+  ],
   "he": [
    {
     "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
     "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar: Highland valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
+    "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar: Na h-Eileanan Siar, Highland valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
    }
   ],
@@ -48,6 +163,12 @@
     "description": "Yellow warning of snow, ice affecting Grampian: Aberdeenshire, Moray valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
     "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Grampian",
+    "description": "Yellow warning of snow, ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
    }
   ],
   "st": [
@@ -55,6 +176,12 @@
     "title": "Yellow warning of snow, ice affecting Strathclyde",
     "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Dunbartonshire, Glasgow, Inverclyde, North Lanarkshire, Renfrewshire, South Lanarkshire, West Dunbartonshire valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Strathclyde",
+    "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
    }
   ],
@@ -64,6 +191,12 @@
     "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
     "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
+    "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
    }
   ],
   "dg": [
@@ -72,17 +205,98 @@
     "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: West Lothian valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
     "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
+    "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, East Lothian, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
    }
   ],
   "ni": [],
-  "wl": [],
-  "nw": [],
-  "ne": [],
-  "yh": [],
-  "wm": [],
-  "em": [],
-  "ee": [],
-  "sw": [],
-  "se": []
+  "wl": [
+   {
+    "title": "Yellow warning of snow affecting Wales",
+    "description": "Yellow warning of snow affecting Wales: Blaenau Gwent, Bridgend, Caerphilly, Cardiff, Carmarthenshire, Ceredigion, Merthyr Tydfil, Monmouthshire, Neath Port Talbot, Newport, Powys, Rhondda Cynon Taf, Torfaen valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   }
+  ],
+  "nw": [
+   {
+    "title": "Yellow warning of snow, ice affecting North West England",
+    "description": "Yellow warning of snow, ice affecting North West England: Blackburn with Darwen, Cumbria, Greater Manchester, Lancashire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   }
+  ],
+  "ne": [
+   {
+    "title": "Yellow warning of snow, ice affecting North East England",
+    "description": "Yellow warning of snow, ice affecting North East England: Darlington, Durham, Gateshead, Newcastle upon Tyne, North Tyneside, Northumberland, South Tyneside, Sunderland valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   }
+  ],
+  "yh": [
+   {
+    "title": "Yellow warning of snow, ice affecting Yorkshire & Humber",
+    "description": "Yellow warning of snow, ice affecting Yorkshire & Humber: North Yorkshire, South Yorkshire, West Yorkshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   }
+  ],
+  "wm": [
+   {
+    "title": "Yellow warning of snow affecting West Midlands",
+    "description": "Yellow warning of snow affecting West Midlands: Herefordshire, Shropshire, Warwickshire, Worcestershire valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   }
+  ],
+  "em": [
+   {
+    "title": "Yellow warning of snow affecting East Midlands",
+    "description": "Yellow warning of snow affecting East Midlands: Northamptonshire valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of snow, ice affecting East Midlands",
+    "description": "Yellow warning of snow, ice affecting East Midlands: Derbyshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
+    "published": ""
+   }
+  ],
+  "ee": [
+   {
+    "title": "Yellow warning of snow affecting East of England",
+    "description": "Yellow warning of snow affecting East of England: Bedford, Cambridgeshire, Central Bedfordshire, Essex, Hertfordshire, Luton valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   }
+  ],
+  "sw": [
+   {
+    "title": "Yellow warning of snow affecting South West England",
+    "description": "Yellow warning of snow affecting South West England: Bath and North East Somerset, Bristol, Devon, Gloucestershire, North Somerset, Somerset, South Gloucestershire, Swindon, Wiltshire valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   },
+   {
+    "title": "Yellow warning of wind affecting South West England",
+    "description": "Yellow warning of wind affecting South West England: Cornwall, Devon, Isles of Scilly, Plymouth valid from 0300 Fri 01 Jan to 1200 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=32076008-fe2f-4cf5-8474-fc1f445a140d&referrer=rss",
+    "published": ""
+   }
+  ],
+  "se": [
+   {
+    "title": "Yellow warning of snow affecting London & South East England",
+    "description": "Yellow warning of snow affecting London & South East England: Bracknell Forest, Buckinghamshire, Greater London, Hampshire, Milton Keynes, Oxfordshire, Reading, Surrey, West Berkshire, Windsor and Maidenhead, Wokingham valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+    "published": ""
+   }
+  ]
  }
 }
