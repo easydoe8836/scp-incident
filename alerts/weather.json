@@ -16,12 +16,6 @@
    },
    {
     "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
-    "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: West Lothian valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
     "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, East Lothian, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
@@ -46,20 +40,8 @@
    },
    {
     "title": "Yellow warning of snow, ice affecting Grampian",
-    "description": "Yellow warning of snow, ice affecting Grampian: Aberdeenshire, Moray valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Grampian",
     "description": "Yellow warning of snow, ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
-    "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar: Highland valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
     "published": ""
    },
    {
@@ -94,12 +76,6 @@
    },
    {
     "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
-    "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
     "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
@@ -124,12 +100,6 @@
    },
    {
     "title": "Yellow warning of snow, ice affecting Strathclyde",
-    "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Dunbartonshire, Glasgow, Inverclyde, North Lanarkshire, Renfrewshire, South Lanarkshire, West Dunbartonshire valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Strathclyde",
     "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
@@ -146,24 +116,12 @@
   "he": [
    {
     "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
-    "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar: Highland valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
     "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar: Na h-Eileanan Siar, Highland valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
    }
   ],
   "gr": [
-   {
-    "title": "Yellow warning of snow, ice affecting Grampian",
-    "description": "Yellow warning of snow, ice affecting Grampian: Aberdeenshire, Moray valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
    {
     "title": "Yellow warning of snow, ice affecting Grampian",
     "description": "Yellow warning of snow, ice affecting Grampian: Aberdeen, Aberdeenshire, Moray valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
@@ -174,12 +132,6 @@
   "st": [
    {
     "title": "Yellow warning of snow, ice affecting Strathclyde",
-    "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Dunbartonshire, Glasgow, Inverclyde, North Lanarkshire, Renfrewshire, South Lanarkshire, West Dunbartonshire valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Strathclyde",
     "description": "Yellow warning of snow, ice affecting Strathclyde: Argyll and Bute, East Ayrshire, East Dunbartonshire, East Renfrewshire, Glasgow, Inverclyde, North Ayrshire, North Lanarkshire, Renfrewshire, South Ayrshire, South Lanarkshire, West Dunbartonshire valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
@@ -188,24 +140,12 @@
   "ta": [
    {
     "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
-    "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
-   {
-    "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
     "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife: Angus, Clackmannanshire, Dundee, Falkirk, Fife, Perth and Kinross, Stirling valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
     "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
     "published": ""
    }
   ],
   "dg": [
-   {
-    "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
-    "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: West Lothian valid from 0300 Wed 30 Dec to 2359 Wed 30 Dec",
-    "link": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-    "published": ""
-   },
    {
     "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
     "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders: Dumfries and Galloway, East Lothian, Edinburgh, Midlothian Council, Scottish Borders, West Lothian valid from 0000 Thu 31 Dec to 1200 Thu 31 Dec",
